@@ -1,0 +1,13 @@
+{
+	"name": "fparticles",
+	"version": "1.0.0",
+	"license": "MIT",
+	"private": true,
+	"type": "module",
+	"exports": {
+		".": "./src/fparticles.js",
+		"./engine": "./src/engine.js",
+		"./shapes": "./src/shapes.js"
+	},
+	"files": ["src"]
+}
