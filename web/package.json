@@ -1,13 +1,20 @@
 {
 	"name": "fparticles",
 	"version": "1.0.0",
+	"description": "Particles that wander, notice and gather into shapes. WebAssembly core, WebGL 2 renderer, no dependencies.",
 	"license": "MIT",
 	"private": true,
 	"type": "module",
+	"sideEffects": false,
+	"types": "./src/fparticles.d.ts",
 	"exports": {
-		".": "./src/fparticles.js",
-		"./engine": "./src/engine.js",
-		"./shapes": "./src/shapes.js"
+		".": { "types": "./src/fparticles.d.ts", "default": "./src/fparticles.js" },
+		"./engine": { "types": "./src/engine.d.ts", "default": "./src/engine.js" },
+		"./shapes": { "types": "./src/shapes.d.ts", "default": "./src/shapes.js" }
+	},
+	"scripts": {
+		"build": "node wasm/build.mjs",
+		"test": "node --test"
 	},
 	"files": ["src"]
 }

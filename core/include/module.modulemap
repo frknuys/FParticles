@@ -1,0 +1,4 @@
+module CFParticles {
+	header "fparticles.h"
+	export *
+}
